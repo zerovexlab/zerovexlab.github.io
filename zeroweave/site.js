@@ -18,7 +18,7 @@ p3t:["无广告与追踪","No ads, no tracking"],p3:["App 不含第三方广告�
 p4t:["进度仅存本地","Progress stays on your device"],p4:["关卡进度仅保存在你的设备本地。","Level progress is saved only on your device."],
 p5t:["全年龄适用","Suitable for all ages"],p5:["游戏不含不适宜内容，适合所有年龄段的玩家。","The game contains no objectionable content and is suitable for players of all ages."],
 p6t:["联系我们","Contact"],p6:["对本政策有任何疑问，请发送邮件至","Questions about this policy? Email"],
-foot:["© 2026 ZeroWeave 归零织线 · 保留所有权利","© 2026 ZeroWeave · All rights reserved"]};
+foot:["© 2026 ZeroVex Lab · 保留所有权利","© 2026 ZeroVex Lab · All rights reserved"]};
 
 let lang=(()=>{try{const v=localStorage.getItem('zw-lang');if(v==='zh'||v==='en')return v}catch(e){}return 'en'})(),copied=false;
 const $=(q)=>[...document.querySelectorAll(q)];
@@ -29,7 +29,7 @@ function render(){
   $('[data-l]').forEach(x=>{const on=x.dataset.l===lang;x.style.background=on?'var(--surface)':'transparent';x.style.boxShadow=on?'0 1px 4px rgba(0,0,0,.18)':'none'});
 }
 document.getElementById('lang').onclick=()=>{lang=lang==='zh'?'en':'zh';try{localStorage.setItem('zw-lang',lang)}catch(e){}render()};
-const EMAIL=[122,101,114,111,46,97,112,112,64,105,99,108,111,117,100,46,99,111,109].map(c=>String.fromCharCode(c)).join('');
+const EMAIL=[115,117,112,112,111,114,116,64,122,101,114,111,118,101,120,108,97,98,46,99,111,109].map(c=>String.fromCharCode(c)).join('');
 const mail=document.getElementById('mail');
 if(mail){mail.textContent=EMAIL;mail.href=[109,97,105,108,116,111,58].map(c=>String.fromCharCode(c)).join('')+EMAIL;}
 const copyBtn=document.getElementById('copy');
