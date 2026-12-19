@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support · ZeroWeave</title>
+<meta name="description" content="ZeroWeave support and FAQ.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%23F4F2EC'/%3E%3Cpath d='M7 8h14L7 20h14' fill='none' stroke='%232E9E6B' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="wrap pt-5 pb-2 flex flex-wrap items-center justify-between gap-3">
+  <a href="index.html" class="flex items-center gap-2 font-black text-[20px] no-underline" style="color:var(--ink)">
+    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h16L6 21h16" stroke="var(--zero)" stroke-width="5"/><path d="M6 7h16L6 21h16" stroke="#D5FFEA" stroke-width="1.3"/></svg>ZeroWeave
+  </a>
+  <nav class="order-3 sm:order-2 w-full sm:w-auto flex justify-center gap-1 rounded-full p-1" style="background:rgba(0,0,0,.05)" aria-label="Pages">
+    <a class="tab" href="index.html"><span data-i="n_home">Home</span></a>
+    <a class="tab on" href="support.html" aria-current="page"><span data-i="n_support">Support</span></a>
+    <a class="tab" href="privacy.html"><span data-i="n_privacy">Privacy</span></a>
+  </nav>
+  <button id="lang" class="order-2 sm:order-3 flex rounded-full p-0.5 text-[12px] font-extrabold" style="background:rgba(0,0,0,.07);border:0;color:var(--ink)" aria-label="切换语言 / Switch language">
+    <span class="rounded-full px-3 py-1.5" data-l="zh">中</span><span class="rounded-full px-3 py-1.5" data-l="en">EN</span>
+  </button>
+</header>
+<main class="wrap pb-10">
+
+<section id="v-support" class="view max-w-2xl mx-auto py-12">
+  <h1 class="text-4xl font-black m-0"><span data-i="s_t">Support</span></h1>
+  <p class="mt-3" style="color:var(--ink-soft)"><span data-i="s_sub">Questions or feedback? Write to me and I'll reply as soon as I can.</span></p>
+  <div class="card mt-8 p-6 flex flex-wrap items-center justify-between gap-4">
+    <div><div class="text-[12px] font-extrabold tracking-wider" style="color:var(--ink-soft)" data-i="m_l">DEVELOPER EMAIL</div><a id="mail" class="text-[17px] font-black break-all" style="color:var(--plus)" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#122;&#101;&#114;&#111;&#46;&#97;&#112;&#112;&#64;&#105;&#99;&#108;&#111;&#117;&#100;&#46;&#99;&#111;&#109;">&#122;&#101;&#114;&#111;&#46;&#97;&#112;&#112;&#64;&#105;&#99;&#108;&#111;&#117;&#100;&#46;&#99;&#111;&#109;</a></div>
+    <button id="copy" class="press rounded-full px-5 py-2.5 font-extrabold text-white" style="background:var(--zero);--b:#21744E;--base:#21744E"><span data-i="copy">Copy</span></button>
+  </div>
+  <h2 class="mt-10 mb-2 text-2xl font-black" data-i="faq">FAQ</h2>
+  <div class="card px-6">
+    <details><summary><span data-i="q1">Why can't ×2 / ± tiles start a thread?</span></summary><p data-i="a1">×2 and ± act on a running value, so every thread must start from a number tile (+n or −n).</p></details>
+    <details><summary><span data-i="q2">How do cracked stones get cleared?</span></summary><p data-i="a2">Cracked Stone tiles cannot be woven through and are affected by gravity. Whenever any orthogonally adjacent tile (up, down, left, or right) is cleared by a zero-sum chain, the neighboring stone tile shatters and disappears along with it.</p></details>
+    <details><summary><span data-i="q3">Where is my progress saved?</span></summary><p data-i="a3">Progress is stored only on your device and is never uploaded. Deleting the app also removes the local progress.</p></details>
+    <details><summary><span data-i="q4">Which iOS versions are supported?</span></summary><p data-i="a4">Requires iOS 13.0 or later.</p></details>
+  </div>
+</section>
+
+</main>
+<footer class="wrap pb-10 text-center text-[13px] font-bold" style="color:var(--ink-soft)"><nav class="flex justify-center gap-5 mb-3"><a href="index.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)" data-i="n_home">Home</a><a href="support.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)" data-i="n_support">Support</a><a href="privacy.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)" data-i="n_privacy">Privacy</a></nav><span data-i="foot">© 2026 ZeroWeave · All rights reserved</span></footer>
+<script src="site.js"></script>
+</body>
+</html>
