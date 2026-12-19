@@ -3,17 +3,524 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ZeroVex Lab</title>
+  <title>ZeroVex Lab · Minimalist Puzzle Games & Digital Utilities</title>
+  <meta name="description" content="ZeroVex Lab crafts calm, tactile puzzle games and focused utility apps built on minimalist geometry and clean logic." />
+  <meta property="og:title" content="ZeroVex Lab" />
+  <meta property="og:description" content="Minimalist Geometry · Tactical Logic · Crafted Digital Tools" />
+  <meta property="og:url" content="https://zerovexlab.com" />
+  <meta property="og:type" content="website" />
   <style>
-    body { margin: 0; background: #090D16; color: #F8FAFC; font-family: -apple-system, BlinkMacSystemFont, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; text-align: center; }
-    h1 { letter-spacing: 0.08em; font-weight: 600; margin-bottom: 8px; }
-    p { color: #94A3B8; font-size: 0.95rem; }
-    a { color: #38BDF8; text-decoration: none; margin-top: 24px; font-size: 0.9rem; }
+    :root {
+      --bg-deep: #090D16;
+      --bg-surface: rgba(30, 41, 59, 0.42);
+      --bg-surface-hover: rgba(30, 41, 59, 0.72);
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-accent: rgba(56, 189, 248, 0.45);
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --accent-ice: #38BDF8;
+      --accent-amber: #F59E0B;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.08) 0%, transparent 55%),
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 100% 100%, 48px 48px, 48px 48px;
+      background-position: center top;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Navigation */
+    header {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(9, 13, 22, 0.78);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a {
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 88px 0 72px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo-badge {
+      width: 108px;
+      height: 108px;
+      border-radius: 26px;
+      padding: 2px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.16), rgba(56, 189, 248, 0.12));
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 32px rgba(56, 189, 248, 0.12);
+      margin-bottom: 32px;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .logo-badge:hover {
+      transform: translateY(-4px) scale(1.02);
+    }
+
+    .logo-badge svg {
+      width: 100%;
+      height: 100%;
+      border-radius: 24px;
+      display: block;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      margin-bottom: 14px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #CBD5E1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-tagline {
+      font-size: 1.05rem;
+      color: var(--accent-ice);
+      letter-spacing: 0.06em;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .hero-desc {
+      max-width: 580px;
+      color: var(--text-secondary);
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+
+    /* Section Headings */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 28px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    /* Product Matrix Grid */
+    .products-section {
+      padding: 20px 0 80px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.25s ease;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .card.featured:hover {
+      background: var(--bg-surface-hover);
+      border-color: var(--border-accent);
+      transform: translateY(-3px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .card-category {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .status-pill {
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .status-review {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent-ice);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .status-proto {
+      background: rgba(245, 158, 11, 0.12);
+      color: var(--accent-amber);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+    }
+
+    .status-planned {
+      background: rgba(148, 163, 184, 0.1);
+      color: var(--text-secondary);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .card h3 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
+
+    .card p {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      line-height: 1.65;
+      margin-bottom: 24px;
+    }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding-top: 16px;
+      border-top: 1px solid rgba(148, 163, 184, 0.1);
+    }
+
+    .btn-primary {
+      color: var(--accent-ice);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: gap 0.2s ease;
+    }
+
+    .card.featured:hover .btn-primary {
+      gap: 8px;
+    }
+
+    .btn-sub {
+      color: var(--text-muted);
+      transition: color 0.2s ease;
+    }
+
+    .btn-sub:hover {
+      color: var(--text-primary);
+    }
+
+    .muted-note {
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    /* Philosophy Strip */
+    .philosophy {
+      padding: 44px 32px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      margin-bottom: 72px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 28px;
+    }
+
+    .principle h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-ice);
+      display: inline-block;
+    }
+
+    .principle p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: auto;
+      border-top: 1px solid var(--border-subtle);
+      padding: 36px 0;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-ice);
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 64px 0 52px;
+      }
+      .nav-links {
+        gap: 16px;
+        font-size: 0.85rem;
+      }
+      .philosophy {
+        padding: 28px 22px;
+      }
+    }
   </style>
 </head>
 <body>
-  <h1>ZEROVEX LAB</h1>
-  <p>Minimalist Geometry · Tactical Logic · Crafted Digital Tools</p>
-  <a href="/zeroweave/">Explore ZeroWeave →</a>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="/" class="brand-lockup">
+        <!-- Mini Scheme A Emblem -->
+        <svg width="26" height="26" viewBox="0 0 512 512" fill="none" xmlns="http://w3.org">
+          <rect width="512" height="512" rx="112" fill="#131B2E"/>
+          <circle cx="256" cy="256" r="168" stroke="#94A3B8" stroke-width="24" stroke-opacity="0.7"/>
+          <path d="M172 154 H340 L172 358 H340" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="256" cy="256" r="22" fill="#38BDF8"/>
+        </svg>
+        <span>ZEROVEX LAB</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="/zeroweave/">ZeroWeave</a>
+        <a href="mailto:hello@zerovexlab.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="logo-badge">
+        <svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="heroBg" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#1E293B"/>
+              <stop offset="100%" stop-color="#090D16"/>
+            </radialGradient>
+          </defs>
+          <rect width="512" height="512" fill="url(#heroBg)"/>
+          <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5">
+            <line x1="256" y1="48" x2="256" y2="464"/>
+            <line x1="48" y1="256" x2="464" y2="256"/>
+            <circle cx="256" cy="256" r="208" stroke-dasharray="4 8"/>
+          </g>
+          <circle cx="256" cy="256" r="156" stroke="#94A3B8" stroke-width="18" stroke-opacity="0.75"/>
+          <path d="M178 160 H334 L178 352 H334" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="256" cy="256" r="18" fill="#38BDF8"/>
+        </svg>
+      </div>
+      <h1>ZEROVEX LAB</h1>
+      <p class="hero-tagline">Minimalist Geometry · Tactical Logic · Crafted Digital Tools</p>
+      <p class="hero-desc">
+        We build calm, tactile puzzle games and focused digital utilities from zero to one—crafted with clean mathematical elegance and zero unnecessary noise.
+      </p>
+    </section>
+
+    <!-- Product Matrix -->
+    <section id="projects" class="products-section">
+      <div class="section-header">
+        <span class="section-title">Featured Releases &amp; Matrix</span>
+      </div>
+
+      <div class="grid">
+        <!-- ZeroWeave -->
+        <article class="card featured">
+          <div>
+            <div class="card-top">
+              <span class="card-category">Puzzle Game · iOS</span>
+              <span class="status-pill status-review">v1.0 In Review</span>
+            </div>
+            <h3>ZeroWeave</h3>
+            <p>
+              Weave numbers across 8 directions and land on zero. Purely offline, pentatonic procedural audio, tactile haptics, and 30 handcrafted logic stages.
+            </p>
+          </div>
+          <div class="card-actions">
+            <a href="/zeroweave/" class="btn-primary">Explore Game <span>→</span></a>
+            <a href="/zeroweave/support.html" class="btn-sub">Support</a>
+            <a href="/zeroweave/privacy.html" class="btn-sub">Privacy</a>
+          </div>
+        </article>
+
+        <!-- Project Hex -->
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="card-category">Strategy Puzzle</span>
+              <span class="status-pill status-proto">In Prototyping</span>
+            </div>
+            <h3>Project Hex</h3>
+            <p>
+              A minimalist hexagonal spatial puzzle exploring topological connections, turn-based foresight, and emergent board states.
+            </p>
+          </div>
+          <div class="card-actions">
+            <span class="muted-note">Second title in active R&amp;D</span>
+          </div>
+        </article>
+
+        <!-- ZeroVex Utilities -->
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="card-category">Productivity Tools</span>
+              <span class="status-pill status-planned">Planned</span>
+            </div>
+            <h3>ZeroVex Utilities</h3>
+            <p>
+              Lightweight, distraction-free macOS and iOS micro-tools engineered for deep focus and everyday clarity.
+            </p>
+          </div>
+          <div class="card-actions">
+            <span class="muted-note">Future macOS &amp; iOS suite</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="philosophy">
+      <div class="principle">
+        <h4><span class="dot"></span>Clean Geometry</h4>
+        <p>Every interface strips away visual clutter so rules and interactions speak for themselves.</p>
+      </div>
+      <div class="principle">
+        <h4><span class="dot"></span>Tactile Precision</h4>
+        <p>Procedural soundscapes and subtle haptics make every action feel crisp and intentional.</p>
+      </div>
+      <div class="principle">
+        <h4><span class="dot"></span>Respect for Attention</h4>
+        <p>Offline-first architecture with zero intrusive tracking or aggressive dark patterns.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 ZeroVex Lab · All rights reserved</div>
+      <div class="footer-links">
+        <a href="/zeroweave/">ZeroWeave</a>
+        <a href="/zeroweave/support.html">Support</a>
+        <a href="/zeroweave/privacy.html">Privacy</a>
+        <a href="mailto:hello@zerovexlab.com">hello@zerovexlab.com</a>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
