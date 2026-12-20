@@ -1,7 +1,7 @@
 const D={
 n_home:["首页","Home"],n_support:["技术支持","Support"],n_privacy:["隐私政策","Privacy"],
 h_t:["归零织线","ZeroWeave"],h_sub:["把数字织成一条线，一笔归零。","Weave the numbers into one thread — and land on zero."],
-b_top:["下载于","Download on the"],b_soon:["即将上架","Coming Soon"],h_note:["极简益智解谜 · iOS 13.0+ · 离线单机","Minimalist puzzle · iOS 13.0+ · Fully offline"],
+b_top:["下载于","Download on the"],h_note:["极简益智解谜 · iOS 13.0+ · 离线单机","Minimalist puzzle · iOS 13.0+ · Fully offline"],
 c1t:["8 方向一笔归零","One Stroke, Eight Directions"],c1b:["上下左右与四个斜向，自由织线，让总和回到 0。连满 8 格，额外奖励 +1 步。","Weave through up, down, left, right and all four diagonals until the sum returns to 0. Connect 8 tiles to earn +1 move."],
 c2t:["5 种战术方块","5 Tactical Tiles"],c2b:["正数、负数、倍增、反转，以及会受重力影响的裂纹石块——五种方块，五种走向与结局。","Positive, negative, multiply, flip, and the gravity-bound Cracked Stone — five tiles, five ways a thread can end."],
 c3t:["五声音阶与触感心流","Pentatonic Sound & Tactile Flow"],c3b:["每一次连线都是一个柔和的五声音阶音符，配合轻盈触感。30 个关卡，100% 有解。","Every link rings a soft pentatonic note with light haptics. 30 levels, every one 100% solvable."],

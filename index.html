@@ -232,12 +232,19 @@
       border-radius: 999px;
       font-weight: 500;
       letter-spacing: 0.02em;
+      white-space: nowrap;
     }
 
     .status-review {
       background: rgba(56, 189, 248, 0.14);
       color: var(--accent-ice);
       border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .status-live {
+      background: rgba(46, 158, 107, 0.14);
+      color: #34C98A;
+      border: 1px solid rgba(46, 158, 107, 0.35);
     }
 
     .status-proto {
@@ -259,6 +266,10 @@
       letter-spacing: 0.02em;
     }
 
+    .card h3 a:hover {
+      color: var(--accent-ice);
+    }
+
     .card p {
       color: var(--text-secondary);
       font-size: 0.92rem;
@@ -268,8 +279,9 @@
 
     .card-actions {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 16px;
+      gap: 10px 16px;
       font-size: 0.88rem;
       font-weight: 500;
       padding-top: 16px;
@@ -281,6 +293,7 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
+      white-space: nowrap;
       transition: gap 0.2s ease;
     }
 
@@ -290,6 +303,7 @@
 
     .btn-sub {
       color: var(--text-muted);
+      white-space: nowrap;
       transition: color 0.2s ease;
     }
 
@@ -448,15 +462,15 @@
           <div>
             <div class="card-top">
               <span class="card-category">Puzzle Game · iOS</span>
-              <span class="status-pill status-review">v1.0 In Review</span>
+              <span class="status-pill status-live">Live on iOS</span>
             </div>
-            <h3>ZeroWeave</h3>
+            <h3><a href="/zeroweave/">ZeroWeave</a></h3>
             <p>
               Weave numbers across 8 directions and land on zero. Purely offline, pentatonic procedural audio, tactile haptics, and 30 handcrafted logic stages.
             </p>
           </div>
           <div class="card-actions">
-            <a href="/zeroweave/" class="btn-primary">Explore Game <span>→</span></a>
+            <a href="https://apps.apple.com/app/id6849240620" target="_blank" rel="noopener" class="btn-primary">App Store <span>↗</span></a>
             <a href="/zeroweave/support.html" class="btn-sub">Support</a>
             <a href="/zeroweave/privacy.html" class="btn-sub">Privacy</a>
           </div>
