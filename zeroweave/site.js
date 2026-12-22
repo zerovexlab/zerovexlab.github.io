@@ -26,6 +26,8 @@ let lang=(()=>{try{const v=localStorage.getItem('zw-lang');if(v==='zh'||v==='en'
 const $=(q)=>[...document.querySelectorAll(q)];
 function render(){
   document.documentElement.lang=lang==='zh'?'zh-CN':'en';
+  const lb=document.getElementById('lang');
+  if(lb)lb.setAttribute('aria-pressed',lang==='zh'?'true':'false');
   $('[data-i]').forEach(n=>n.textContent=D[n.dataset.i][lang==='zh'?0:1]);
   const cb=document.querySelector('#copy [data-i]');if(cb)cb.textContent=D[copied?'copied':'copy'][lang==='zh'?0:1];
   $('[data-l]').forEach(x=>{const on=x.dataset.l===lang;x.style.background=on?'var(--surface)':'transparent';x.style.boxShadow=on?'0 1px 4px rgba(0,0,0,.18)':'none'});
