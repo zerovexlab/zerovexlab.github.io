@@ -1,0 +1,88 @@
+:root {
+  --bg: #f6f5f0;
+  --surface: #eceae1;
+  --border: rgba(45, 58, 50, 0.12);
+  --text: #222b25;
+  --muted: #5e6d63;
+  --accent: #4c6b58;
+  --accent-soft: rgba(76, 107, 88, 0.12);
+  --badge: #3b5645;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --surface: #171a21;
+    --border: rgba(232, 184, 109, 0.16);
+    --text: #f3efe6;
+    --muted: #9aa0ab;
+    --accent: #e5a952;
+    --accent-soft: rgba(229, 169, 82, 0.12);
+    --badge: #f0bc6e;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 780px; margin: 0 auto; padding: 28px 22px 64px; }
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 40px;
+  flex-wrap: wrap; gap: 12px;
+}
+.brand { font-weight: 600; font-size: 17px; letter-spacing: 0.02em; color: var(--text); display: flex; align-items: center; gap: 8px; }
+.brand-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); display: inline-block; }
+nav { display: flex; align-items: center; gap: 18px; font-size: 14px; }
+nav a { color: var(--muted); font-weight: 500; }
+nav a.active, nav a:hover { color: var(--accent); text-decoration: none; }
+.lang-btn {
+  background: var(--accent-soft); color: var(--accent); border: 1px solid var(--border);
+  border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 12px; }
+.subtitle { font-size: 17px; color: var(--muted); margin-bottom: 24px; }
+.meta-pill {
+  display: inline-block; font-size: 13px; color: var(--badge); background: var(--accent-soft);
+  padding: 5px 14px; border-radius: 999px; border: 1px solid var(--border); margin-bottom: 32px;
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 40px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+}
+.card-icon { font-size: 20px; color: var(--accent); margin-bottom: 10px; font-weight: 600; }
+.card h2 { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
+.card p { font-size: 14px; color: var(--muted); }
+.section { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 18px; }
+.section h2 { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
+.section p { font-size: 14.5px; color: var(--muted); }
+.email-box {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; margin-top: 12px;
+}
+.email-text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 15px; font-weight: 600; color: var(--text); }
+.copy-btn {
+  background: var(--accent); color: var(--bg); border: none; border-radius: 8px;
+  padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+.badge-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+.badge-item {
+  font-size: 13px; font-weight: 500; color: var(--accent); background: var(--accent-soft);
+  padding: 4px 12px; border-radius: 999px; border: 1px solid var(--border);
+}
+footer {
+  margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+  font-size: 13px; color: var(--muted);
+}
+.footer-links { display: flex; gap: 16px; }
+[data-lang="zh"] { display: none; }
+body.zh [data-lang="en"] { display: none; }
+body.zh [data-lang="zh"] { display: inline; }
+body.zh div[data-lang="zh"], body.zh p[data-lang="zh"], body.zh h1[data-lang="zh"], body.zh h2[data-lang="zh"] { display: block; }
+body.zh span[data-lang="zh"] { display: inline; }
