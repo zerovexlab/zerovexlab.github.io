@@ -40,6 +40,12 @@ svg { display: block; }
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;min-height:100vh;color:var(--ink);background:var(--paper-lo) radial-gradient(120% 70% at 50% 0,var(--paper-hi),var(--paper-lo));font-family:Nunito,ui-rounded,"SF Pro Rounded","PingFang SC","Microsoft YaHei",sans-serif;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+@media (min-width:768px){
+  header.wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+  header.wrap > a{justify-self:start;white-space:nowrap}
+  header.wrap > nav{justify-self:center}
+  header.wrap > #lang{justify-self:end}
+}
 .card{background:var(--surface);border-radius:26px;box-shadow:0 14px 30px -14px rgba(80,66,35,.25),0 2px 6px rgba(80,66,35,.06)}
 .press{border:0;cursor:pointer;transition:transform .09s,box-shadow .09s;box-shadow:0 3px 0 var(--base,var(--surface-base)),0 7px 12px rgba(70,55,30,.14),inset 0 1px 0 var(--hl)}
 .press:hover{transform:translateY(1px);box-shadow:0 2px 0 var(--base,var(--surface-base)),0 5px 10px rgba(70,55,30,.14),inset 0 1px 0 var(--hl)}

@@ -6,13 +6,15 @@
   try { saved = localStorage.getItem("sw_lang"); } catch (e) {}
   var zh = saved === "zh";
   var langBtn = document.getElementById("lang");
-  var langOpts = document.querySelectorAll(".lang-opt");
+  var langOpts = document.querySelectorAll("[data-l]");
   function applyLang() {
     document.body.classList.toggle("zh", zh);
     document.documentElement.lang = zh ? "zh-CN" : "en";
     if (langBtn) langBtn.setAttribute("aria-pressed", zh ? "true" : "false");
     for (var i = 0; i < langOpts.length; i++) {
-      langOpts[i].classList.toggle("on", langOpts[i].getAttribute("data-l") === (zh ? "zh" : "en"));
+      var on = langOpts[i].getAttribute("data-l") === (zh ? "zh" : "en");
+      langOpts[i].style.background = on ? "var(--surface)" : "transparent";
+      langOpts[i].style.boxShadow = on ? "0 1px 4px rgba(0,0,0,.18)" : "none";
     }
   }
   applyLang();

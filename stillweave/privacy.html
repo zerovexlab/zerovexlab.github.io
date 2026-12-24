@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy · Stillweave · ZeroVex Lab</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="64x64" href="icon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="description" content="Stillweave privacy policy: completely offline audio synthesis, no data collection, no ads, no accounts, and no third-party analytics SDKs.">
@@ -20,61 +20,47 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <a class="brand" href="../"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--accent)" stroke-width="4.4"/><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--accent-hi)" stroke-width="1.1"/></svg><span>Stillweave</span><span style="color:var(--muted);font-weight:400;">· 静织</span></a>
-    <nav aria-label="Pages">
-      <a href="index.html"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
-      <a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a>
-      <a href="privacy.html" class="active" aria-current="page"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
-    </nav>
-    <button id="lang" type="button" class="lang-btn" aria-label="切换语言 / Switch language" aria-pressed="false"><span class="lang-opt" data-l="zh">中</span><span class="lang-opt on" data-l="en">EN</span></button>
-  </header>
-  <main>
-  <h1><span data-lang="en">Privacy Policy</span><span data-lang="zh">隐私政策</span></h1>
-  <p class="updated" data-lang="en">Last updated: 2026-12-24</p>
-  <p class="updated" data-lang="zh">最后更新：2026-12-24</p>
-  <div class="badge-row">
-    <span class="badge-item" data-lang="en">✓ Data Not Collected</span>
-    <span class="badge-item" data-lang="zh">✓ 不收集任何用户数据</span>
-    <span class="badge-item" data-lang="en">✓ 100% Offline Audio Engine</span>
-    <span class="badge-item" data-lang="zh">✓ 100% 本地离线音频引擎</span>
-  </div>
+<header class="wrap pt-5 pb-2 flex flex-wrap items-center justify-between gap-3">
+  <a href="../" class="flex items-center gap-2 font-black text-[20px] no-underline" style="color:var(--ink)">
+    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--zero)" stroke-width="4.4"/><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--zero-hi)" stroke-width="1.1"/></svg>Stillweave<span class="text-[15px] font-bold" style="color:var(--ink-soft)">· 静织</span>
+  </a>
+  <nav class="order-3 sm:order-2 w-full sm:w-auto flex justify-center gap-1 rounded-full p-1" style="background:var(--nav-track)" aria-label="Pages">
+    <a class="tab" href="index.html"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
+    <a class="tab" href="support.html"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a>
+    <a class="tab on" href="privacy.html" aria-current="page"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+  </nav>
+  <button id="lang" type="button" class="order-2 sm:order-3 flex rounded-full p-0.5 text-[12px] font-extrabold" style="background:var(--nav-track);border:0;color:var(--ink)" aria-label="切换语言 / Switch language" aria-pressed="false"><span class="rounded-full px-3 py-1.5" data-l="zh">中</span><span class="rounded-full px-3 py-1.5" data-l="en">EN</span></button>
+</header>
+<main class="wrap pb-10">
 
-  <div class="card prose">
+<section id="v-privacy" class="view max-w-2xl mx-auto py-12">
+  <h1 class="text-4xl font-black m-0"><span data-lang="en">Privacy Policy</span><span data-lang="zh">隐私政策</span></h1>
+  <div class="mt-6 flex flex-wrap gap-2">
+    <div class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[13px] font-black" style="background:var(--zero);color:var(--on-zero)"><span aria-hidden="true">✓</span><span data-lang="en">Data Not Collected</span><span data-lang="zh">不收集任何用户数据</span></div>
+    <div class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[13px] font-black" style="background:var(--zero);color:var(--on-zero)"><span aria-hidden="true">✓</span><span data-lang="en">100% Offline Audio Engine</span><span data-lang="zh">100% 本地离线音频引擎</span></div>
+  </div>
+  <div class="card mt-6 p-7 grid gap-6">
     <div>
-      <h2><span data-lang="en">Zero Data Collection</span><span data-lang="zh">零数据收集声明</span></h2>
-      <p data-lang="en">ZeroVex Lab does not collect, store, transmit, or sell any personal data, usage analytics, device identifiers, or diagnostics from Stillweave. We do not operate backend tracking servers and integrate no third-party advertising or analytics SDKs.</p>
-      <p data-lang="zh">ZeroVex Lab 不会从《静织 / Stillweave》收集、存储、传输或出售任何个人身份信息、使用行为分析、设备标识符或诊断数据。我们不运营任何追踪服务器，也未集成任何第三方广告或统计分析 SDK。</p>
+      <h2 class="text-[17px] font-black m-0"><span data-lang="en">Zero Data Collection</span><span data-lang="zh">零数据收集声明</span></h2>
+      <p class="mt-1.5 leading-relaxed" style="color:var(--ink-soft)"><span data-lang="en">ZeroVex Lab does not collect, store, transmit, or sell any personal data, usage analytics, device identifiers, or diagnostics from Stillweave. We do not operate backend tracking servers and integrate no third-party advertising or analytics SDKs.</span><span data-lang="zh">ZeroVex Lab 不会从《静织 / Stillweave》收集、存储、传输或出售任何个人身份信息、使用行为分析、设备标识符或诊断数据。我们不运营任何追踪服务器，也未集成任何第三方广告或统计分析 SDK。</span></p>
     </div>
     <div>
-      <h2><span data-lang="en">On-Device Local Storage</span><span data-lang="zh">纯本地设备存储</span></h2>
-      <p data-lang="en">All soundscapes are synthesized procedurally on your device. Your saved mixes, pinned items, theme appearance, and timer settings remain strictly inside local storage on your iPhone.</p>
-      <p data-lang="zh">所有自然声景均在您的设备本地实时程序化合成。您保存的混音配方、置顶列表、外观主题与定时设置仅保存在您的 iPhone 本地存储中，永不离开您的设备。</p>
+      <h2 class="text-[17px] font-black m-0"><span data-lang="en">On-Device Local Storage</span><span data-lang="zh">纯本地设备存储</span></h2>
+      <p class="mt-1.5 leading-relaxed" style="color:var(--ink-soft)"><span data-lang="en">All soundscapes are synthesized procedurally on your device. Your saved mixes, pinned items, theme appearance, and timer settings remain strictly inside local storage on your iPhone.</span><span data-lang="zh">所有自然声景均在您的设备本地实时程序化合成。您保存的混音配方、置顶列表、外观主题与定时设置仅保存在您的 iPhone 本地存储中，永不离开您的设备。</span></p>
     </div>
     <div>
-      <h2><span data-lang="en">In-App Purchases (Apple StoreKit)</span><span data-lang="zh">应用内购买（Apple StoreKit）</span></h2>
-      <p data-lang="en">The optional Stillweave Pro one-time unlock is processed exclusively by Apple through StoreKit. ZeroVex Lab never has access to your Apple ID, payment method, or billing details.</p>
-      <p data-lang="zh">可选的 Stillweave Pro 一次性买断内购完全由苹果官方 StoreKit 安全处理。ZeroVex Lab 无法访问您的 Apple ID、付款方式或任何账单详情。</p>
+      <h2 class="text-[17px] font-black m-0"><span data-lang="en">In-App Purchases (Apple StoreKit)</span><span data-lang="zh">应用内购买（Apple StoreKit）</span></h2>
+      <p class="mt-1.5 leading-relaxed" style="color:var(--ink-soft)"><span data-lang="en">The optional Stillweave Pro one-time unlock is processed exclusively by Apple through StoreKit. ZeroVex Lab never has access to your Apple ID, payment method, or billing details.</span><span data-lang="zh">可选的 Stillweave Pro 一次性买断内购完全由苹果官方 StoreKit 安全处理。ZeroVex Lab 无法访问您的 Apple ID、付款方式或任何账单详情。</span></p>
     </div>
     <div>
-      <h2><span data-lang="en">Contact Us</span><span data-lang="zh">联系我们</span></h2>
-      <p data-lang="en">If you have any questions regarding this Privacy Policy, please contact us at <a id="mail" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;</a>.</p>
-      <p data-lang="zh">如对本隐私政策有任何疑问，请发送邮件至 <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;</a> 与我们联系。</p>
+      <h2 class="text-[17px] font-black m-0"><span data-lang="en">Contact Us</span><span data-lang="zh">联系我们</span></h2>
+      <p class="mt-1.5 leading-relaxed" style="color:var(--ink-soft)"><span data-lang="en">If you have any questions regarding this Privacy Policy, please contact us at <a id="mail" class="font-black" style="color:var(--plus)" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;</a>.</span><span data-lang="zh">如对本隐私政策有任何疑问，请发送邮件至 <a class="font-black" style="color:var(--plus)" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;</a> 与我们联系。</span></p>
     </div>
   </div>
-  </main>
+</section>
 
-  <footer>
-    <div class="footer-links">
-      <a href="index.html"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
-      <a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a>
-      <a href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
-    </div>
-    <div><span data-lang="en">© 2026 ZeroVex Lab · All rights reserved</span><span data-lang="zh">© 2026 ZeroVex Lab · 保留所有权利</span></div>
-  </footer>
-</div>
-
+</main>
+<footer class="wrap pb-10 text-center text-[13px] font-bold" style="color:var(--ink-soft)"><nav class="flex justify-center gap-5 mb-3" aria-label="Footer"><a href="index.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a><a href="support.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a><a href="privacy.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a></nav><span><span data-lang="en">© 2026 ZeroVex Lab · All rights reserved</span><span data-lang="zh">© 2026 ZeroVex Lab · 保留所有权利</span></span></footer>
 <script src="site.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7447064e29d3444384545496657fa61f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
