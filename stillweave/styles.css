@@ -42,9 +42,12 @@ nav { display: flex; align-items: center; gap: 18px; font-size: 14px; }
 nav a { color: var(--muted); font-weight: 500; }
 nav a.active, nav a:hover { color: var(--accent); text-decoration: none; }
 .lang-btn {
+  display: inline-flex; align-items: center; gap: 2px;
   background: var(--accent-soft); color: var(--accent); border: 1px solid var(--border);
-  border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600; cursor: pointer;
+  border-radius: 999px; padding: 2px; font-size: 12px; font-weight: 600; cursor: pointer;
 }
+.lang-opt { padding: 2px 9px; border-radius: 999px; opacity: 0.65; }
+.lang-opt.on { background: var(--accent); color: var(--bg); opacity: 1; }
 h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 12px; }
 .subtitle { font-size: 17px; color: var(--muted); margin-bottom: 24px; }
 .meta-pill {
