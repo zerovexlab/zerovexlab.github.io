@@ -30,12 +30,13 @@
   }
   var copyBtn = document.getElementById("copy");
   if (copyBtn) {
-    var copyHTML = copyBtn.innerHTML;
+    var copyLabel = document.getElementById("copy-label");
+    var copyHTML = copyLabel.innerHTML;
     var resetTimer = null;
     var showCopied = function () {
       clearTimeout(resetTimer);
-      copyBtn.textContent = zh ? "已复制 ✓" : "Copied ✓";
-      resetTimer = setTimeout(function () { copyBtn.innerHTML = copyHTML; }, 1800);
+      copyLabel.textContent = zh ? "已复制 ✓" : "Copied ✓";
+      resetTimer = setTimeout(function () { copyLabel.innerHTML = copyHTML; }, 1800);
     };
     copyBtn.addEventListener("click", function () {
       var fallback = function () {

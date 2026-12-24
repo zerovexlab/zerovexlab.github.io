@@ -50,6 +50,7 @@ nav a.active, nav a:hover { color: var(--accent); text-decoration: none; }
 .lang-opt.on { background: var(--accent); color: var(--bg); opacity: 1; }
 h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 12px; }
 .subtitle { font-size: 17px; color: var(--muted); margin-bottom: 24px; }
+.updated { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
 .meta-pill {
   display: inline-block; font-size: 13px; color: var(--badge); background: var(--accent-soft);
   padding: 5px 14px; border-radius: 999px; border: 1px solid var(--border); margin-bottom: 32px;
