@@ -22,13 +22,13 @@
 <body>
 <div class="wrap">
   <header>
-    <a class="brand" href="../"><span class="brand-dot"></span><span>Stillweave</span><span style="color:var(--muted);font-weight:400;">· 静织</span></a>
+    <a class="brand" href="../"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--accent)" stroke-width="4.4"/><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--accent-hi)" stroke-width="1.1"/></svg><span>Stillweave</span><span style="color:var(--muted);font-weight:400;">· 静织</span></a>
     <nav aria-label="Pages">
       <a href="index.html"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
       <a href="support.html" class="active" aria-current="page"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a>
       <a href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
-      <button id="lang" type="button" class="lang-btn" aria-label="切换语言 / Switch language" aria-pressed="false"><span class="lang-opt" data-l="zh">中</span><span class="lang-opt on" data-l="en">EN</span></button>
     </nav>
+    <button id="lang" type="button" class="lang-btn" aria-label="切换语言 / Switch language" aria-pressed="false"><span class="lang-opt" data-l="zh">中</span><span class="lang-opt on" data-l="en">EN</span></button>
   </header>
   <main>
   <h1><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></h1>
@@ -47,28 +47,28 @@
     </div>
   </div>
 
-  <div class="section">
-    <h2><span data-lang="en">How do I restore Stillweave Pro on a new iPhone?</span><span data-lang="zh">更换新手机或重装后，如何恢复 Stillweave Pro 权益？</span></h2>
-    <p data-lang="en">Stillweave Pro is a one-time, non-consumable purchase tied permanently to your Apple ID. Open Stillweave, tap the Settings icon in the top-right corner, and tap "Restore Purchases" to unlock your Pro access at no extra cost.</p>
-    <p data-lang="zh">Stillweave Pro 为一次性非消耗型买断制，永久绑定您的 Apple ID。重装或换机后，打开《静织》点击右上角设置图标，选择「恢复购买（Restore Purchases）」即可免费恢复全部权限。</p>
-  </div>
-
-  <div class="section">
-    <h2><span data-lang="en">Does audio keep playing when the screen is locked or Silent Mode is on?</span><span data-lang="zh">锁屏或开启侧边静音模式时，声音会继续播放吗？</span></h2>
-    <p data-lang="en">Yes. Stillweave uses the system media playback session, so soundscapes continue smoothly after locking your screen and remain audible even when Silent mode is enabled.</p>
-    <p data-lang="zh">会的。《静织》使用系统级媒体播放会话，锁屏后仍会持续稳定播放，且即使开启了 iPhone 侧边静音开关也能正常出声。</p>
-  </div>
-
-  <div class="section">
-    <h2><span data-lang="en">Where are my custom mixes saved?</span><span data-lang="zh">我的自定义混音保存在哪里？</span></h2>
-    <p data-lang="en">All custom mixes, pinned favorites, and timer preferences are stored locally on your device. No account login or cloud upload is ever required.</p>
-    <p data-lang="zh">所有自定义混音、常驻置顶列表与定时偏好均安全保存在您的设备本地，无需注册账号或上传云端。</p>
-  </div>
-
-  <div class="section">
-    <h2><span data-lang="en">Which iOS versions are supported?</span><span data-lang="zh">支持哪些 iOS 系统版本？</span></h2>
-    <p data-lang="en">Stillweave requires iOS 17.5 or later.</p>
-    <p data-lang="zh">《静织》最低支持 iOS 17.5 及以上系统版本。</p>
+  <h2 class="faq-title"><span data-lang="en">FAQ</span><span data-lang="zh">常见问题</span></h2>
+  <div class="card faq">
+    <details>
+      <summary><span data-lang="en">How do I restore Stillweave Pro on a new iPhone?</span><span data-lang="zh">更换新手机或重装后，如何恢复 Stillweave Pro 权益？</span></summary>
+      <p data-lang="en">Stillweave Pro is a one-time, non-consumable purchase tied permanently to your Apple ID. Open Stillweave, tap the Settings icon in the top-right corner, and tap "Restore Purchases" to unlock your Pro access at no extra cost.</p>
+      <p data-lang="zh">Stillweave Pro 为一次性非消耗型买断制，永久绑定您的 Apple ID。重装或换机后，打开《静织》点击右上角设置图标，选择「恢复购买（Restore Purchases）」即可免费恢复全部权限。</p>
+    </details>
+    <details>
+      <summary><span data-lang="en">Does audio keep playing when the screen is locked or Silent Mode is on?</span><span data-lang="zh">锁屏或开启侧边静音模式时，声音会继续播放吗？</span></summary>
+      <p data-lang="en">Yes. Stillweave uses the system media playback session, so soundscapes continue smoothly after locking your screen and remain audible even when Silent mode is enabled.</p>
+      <p data-lang="zh">会的。《静织》使用系统级媒体播放会话，锁屏后仍会持续稳定播放，且即使开启了 iPhone 侧边静音开关也能正常出声。</p>
+    </details>
+    <details>
+      <summary><span data-lang="en">Where are my custom mixes saved?</span><span data-lang="zh">我的自定义混音保存在哪里？</span></summary>
+      <p data-lang="en">All custom mixes, pinned favorites, and timer preferences are stored locally on your device. No account login or cloud upload is ever required.</p>
+      <p data-lang="zh">所有自定义混音、常驻置顶列表与定时偏好均安全保存在您的设备本地，无需注册账号或上传云端。</p>
+    </details>
+    <details>
+      <summary><span data-lang="en">Which iOS versions are supported?</span><span data-lang="zh">支持哪些 iOS 系统版本？</span></summary>
+      <p data-lang="en">Stillweave requires iOS 17.5 or later.</p>
+      <p data-lang="zh">《静织》最低支持 iOS 17.5 及以上系统版本。</p>
+    </details>
   </div>
   </main>
 
