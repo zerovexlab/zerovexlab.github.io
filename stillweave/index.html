@@ -10,6 +10,11 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="description" content="Stillweave: a minimalist offline sound machine for iPhone. 11 organic soundscapes, an 8-track Studio mixer, custom fade-out sleep timers, Siri &amp; Shortcuts — zero ads, zero accounts, one-time unlock.">
 <link rel="canonical" href="https://zerovexlab.com/stillweave/">
+<link rel="alternate" hreflang="en" href="https://zerovexlab.com/stillweave/">
+<link rel="alternate" hreflang="zh-CN" href="https://zerovexlab.com/zh/stillweave/">
+<link rel="alternate" hreflang="x-default" href="https://zerovexlab.com/stillweave/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ZeroVex Lab">
 <meta property="og:title" content="Stillweave · ZeroVex Lab">
@@ -18,6 +23,7 @@
 <meta property="og:image" content="https://zerovexlab.com/android-chrome-512x512.png">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="styles.css">
+<script src="/lang.js"></script>
 </head>
 <body>
 <header class="wrap pt-5 pb-2 flex flex-wrap items-center justify-between gap-3">
@@ -25,24 +31,24 @@
     <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--zero)" stroke-width="4.4"/><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--zero-hi)" stroke-width="1.1"/></svg>Stillweave<span class="text-[15px] font-bold" style="color:var(--ink-soft)">· 静织</span>
   </a>
   <nav class="order-3 sm:order-2 w-full sm:w-auto flex justify-center gap-1 rounded-full p-1" style="background:var(--nav-track)" aria-label="Pages">
-    <a class="tab on" href="index.html" aria-current="page"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
-    <a class="tab" href="support.html"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a>
-    <a class="tab" href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+    <a class="tab on" href="index.html" aria-current="page">Home</a>
+    <a class="tab" href="support.html">Support</a>
+    <a class="tab" href="privacy.html">Privacy</a>
   </nav>
-  <button id="lang" type="button" class="order-2 sm:order-3 flex rounded-full p-0.5 text-[12px] font-extrabold" style="background:var(--nav-track);border:0;color:var(--ink)" aria-label="切换语言 / Switch language" aria-pressed="false"><span class="rounded-full px-3 py-1.5" data-l="zh">中</span><span class="rounded-full px-3 py-1.5" data-l="en">EN</span></button>
+  <span id="lang" class="order-2 sm:order-3 flex rounded-full p-0.5 text-[12px] font-extrabold" style="background:var(--nav-track);color:var(--ink)"><a class="rounded-full px-3 py-1.5" data-l="zh" href="/zh/stillweave/" lang="zh-CN" hreflang="zh-CN">中</a><a class="rounded-full px-3 py-1.5 lang-opt on" data-l="en" href="/stillweave/" lang="en" hreflang="en" aria-current="true">EN</a></span>
 </header>
 <main class="wrap pb-10">
 
 <section id="v-home" class="view">
   <div class="grid md:grid-cols-2 gap-10 items-center py-12 md:py-20">
     <div>
-      <h1 class="font-black tracking-tight" style="font-size:clamp(40px,7vw,64px);line-height:1.05;margin:0"><span data-lang="en">Stillweave</span><span data-lang="zh">静织</span></h1>
-      <p class="mt-5 text-lg leading-relaxed" style="color:var(--ink-soft);max-width:44ch"><span data-lang="en">Procedural ambient soundscapes woven in real time — for deep sleep, calm focus, and quiet nights.</span><span data-lang="zh">实时程序化编织的自然声景——专为深度助眠、安静专注与宁静夜晚打造。</span></p>
+      <h1 class="font-black tracking-tight" style="font-size:clamp(40px,7vw,64px);line-height:1.05;margin:0">Stillweave</h1>
+      <p class="mt-5 text-lg leading-relaxed" style="color:var(--ink-soft);max-width:44ch">Procedural ambient soundscapes woven in real time — for deep sleep, calm focus, and quiet nights.</p>
       <a href="https://apps.apple.com/app/id6851541990" target="_blank" rel="noopener" class="mt-8 inline-flex items-center gap-3 rounded-2xl bg-black text-white px-5 py-2.5 no-underline" aria-label="Download on the App Store">
         <svg width="26" height="30" viewBox="0 0 26 30" fill="#fff" aria-hidden="true"><path d="M13 7.500c-2-1.600-6.500-1.800-8.700 1.600-2.200 3.400-.6 9.600 1.800 12.200 1.400 1.500 2.800 1.300 3.500.9 1-.5 2.500-.5 3.400 0 .8.400 2.100.600 3.500-.9 1.300-1.400 2.200-3.200 2.700-4.500-3-1.300-3.500-5.700 0-7.600-1.500-2-4.500-2.200-6.200-1.700z"/><path d="M14 6c.4-1.800 1.600-3.600 3.600-4.300.2 2.300-1.200 4.100-3.600 4.300z"/></svg>
-        <div class="leading-tight text-left"><div class="text-[10px] opacity-80"><span data-lang="en">Download on the</span><span data-lang="zh">下载于</span></div><div class="font-extrabold text-[17px]">App Store</div></div>
+        <div class="leading-tight text-left"><div class="text-[10px] opacity-80">Download on the</div><div class="font-extrabold text-[17px]">App Store</div></div>
       </a>
-      <p class="mt-4 text-[13px] font-bold" style="color:var(--ink-soft)"><span data-lang="en">Pure Offline Synthesis · iOS 17.5+ · No Ads · One-Time Purchase</span><span data-lang="zh">纯离线实时合成 · iOS 17.5+ · 零广告 · 一次终身买断</span></p>
+      <p class="mt-4 text-[13px] font-bold" style="color:var(--ink-soft)">Pure Offline Synthesis · iOS 17.5+ · No Ads · One-Time Purchase</p>
     </div>
     <div class="demo mx-auto" aria-hidden="true">
       <div class="card p-6">
@@ -70,33 +76,33 @@
   <div class="grid md:grid-cols-2 gap-5">
     <article class="card p-7">
       <div class="w-11 h-11 rounded-2xl grid place-items-center text-[19px] font-black" style="background:var(--zero);color:var(--on-zero)" aria-hidden="true">≈</div>
-      <h2 class="mt-4 text-[19px] font-black"><span data-lang="en">11 Curated Soundscapes</span><span data-lang="zh">11 款精选自然声景</span></h2>
-      <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)"><span data-lang="en">From rain at the window and the soothing hum of a box fan to crackling fireside rain and deep ocean swells — eleven hand-tuned soundscapes. One tap, instant calm.</span><span data-lang="zh">从深度助眠、窗边听雨到禅意风铃、深海潮涌与炉火夜雨——11 款精心调校的自然声景，轻点一瞬，即刻沉入安宁。</span></p>
+      <h2 class="mt-4 text-[19px] font-black">11 Curated Soundscapes</h2>
+      <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)">From rain at the window and the soothing hum of a box fan to crackling fireside rain and deep ocean swells — eleven hand-tuned soundscapes. One tap, instant calm.</p>
     </article>
     <article class="card p-7">
       <div class="w-11 h-11 rounded-2xl grid place-items-center text-[19px] font-black" style="background:var(--zero);color:var(--on-zero)" aria-hidden="true">∿</div>
-      <h2 class="mt-4 text-[19px] font-black"><span data-lang="en">8-Track Studio Mixer</span><span data-lang="zh">8 轨实时调音室</span></h2>
-      <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)"><span data-lang="en">Your own private sound studio: eight independent channels — Earth, Mist, Rain, Fan, Breeze, Depth, Chimes, and Ember — to layer, balance, and weave into a blend that's unmistakably yours. Roll a fresh variation, then save, edit, rename, or duplicate your mixes.</span><span data-lang="zh">把大地、薄雾、雨、风扇、微风、深海、风铃与炉火八条独立音轨握在手中，随心叠加、精细配比，织出只属于你的声音配方；一键生成全新变奏，满意后保存，随时编辑、重命名或复制。</span></p>
+      <h2 class="mt-4 text-[19px] font-black">8-Track Studio Mixer</h2>
+      <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)">Your own private sound studio: eight independent channels — Earth, Mist, Rain, Fan, Breeze, Depth, Chimes, and Ember — to layer, balance, and weave into a blend that's unmistakably yours. Roll a fresh variation, then save, edit, rename, or duplicate your mixes.</p>
     </article>
     <article class="card p-7">
       <div class="w-11 h-11 rounded-2xl grid place-items-center text-[19px] font-black" style="background:var(--zero);color:var(--on-zero)" aria-hidden="true">∞</div>
-      <h2 class="mt-4 text-[19px] font-black"><span data-lang="en">Gentle Sleep Timer &amp; Lock Screen</span><span data-lang="zh">睡眠渐弱定时与锁屏安睡</span></h2>
-      <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)"><span data-lang="en">Drift off on your own terms: 15/30/60 minutes, any custom span from 5 to 240 minutes, or an end time on the clock — then let the sound melt away with a silky 5/15/30 second fade. Playback sails through the Lock Screen, complete with per-scene artwork.</span><span data-lang="zh">按自己的节奏入睡——15/30/60 分钟、5–240 分钟自定义时长，或指定时刻结束，再由 5/15/30 秒柔滑淡出将声音轻轻收走；锁屏后台稳定播放，每款声景还配有专属锁屏封面。</span></p>
+      <h2 class="mt-4 text-[19px] font-black">Gentle Sleep Timer &amp; Lock Screen</h2>
+      <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)">Drift off on your own terms: 15/30/60 minutes, any custom span from 5 to 240 minutes, or an end time on the clock — then let the sound melt away with a silky 5/15/30 second fade. Playback sails through the Lock Screen, complete with per-scene artwork.</p>
     </article>
     <article class="card p-7">
       <div class="w-11 h-11 rounded-2xl grid place-items-center text-[19px] font-black" style="background:var(--zero);color:var(--on-zero)" aria-hidden="true">♪</div>
-      <h2 class="mt-4 text-[19px] font-black"><span data-lang="en">Siri &amp; Shortcuts</span><span data-lang="zh">Siri 与快捷指令</span></h2>
-      <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)"><span data-lang="en">Hands-free calm: “Hey Siri, play Stillweave” starts your soundscape, and “Hey Siri, pause Stillweave” settles it to silence. Plug into Shortcuts automations — like playback the moment Sleep Focus switches on — and trigger it right from the Lock Screen.</span><span data-lang="zh">说一句「嘿 Siri，播放 Stillweave」，声景即刻铺开；「嘿 Siri，暂停 Stillweave」，喧嚣安静收尾。还能接入快捷指令自动化——睡眠专注模式一开启便自动播放，锁屏也能直接触发。</span></p>
+      <h2 class="mt-4 text-[19px] font-black">Siri &amp; Shortcuts</h2>
+      <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)">Hands-free calm: “Hey Siri, play Stillweave” starts your soundscape, and “Hey Siri, pause Stillweave” settles it to silence. Plug into Shortcuts automations — like playback the moment Sleep Focus switches on — and trigger it right from the Lock Screen.</p>
     </article>
   </div>
   <div class="card mt-5 p-7">
-    <h2 class="text-[19px] font-black"><span data-lang="en">No Subscriptions. No Accounts. Zero Tracking.</span><span data-lang="zh">无订阅套路 · 无需注册 · 零数据收集</span></h2>
-    <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)"><span data-lang="en">Stillweave runs 100% offline on your iPhone, with a fine-tunable in-app Volume slider and interfaces in English, 简体中文, and 繁體中文. Start with 5 soundscapes and 4-track Studio mixing free forever, or unlock Stillweave Pro with a single $4.99 purchase and own all 11 soundscapes, the complete 8-track Studio, and up to 200 saved mixes for life.</span><span data-lang="zh">《静织》100% 在您的 iPhone 本地离线运行，内置音量滑杆，支持 English、简体中文与繁體中文界面。免费版即可畅听 5 款声景并使用 4 轨基础混音；只需一次 $4.99 买断 Stillweave Pro，全部 11 款声景、完整 8 轨调音室与最多 200 条自定义混音，永久归你所有。</span></p>
+    <h2 class="text-[19px] font-black">No Subscriptions. No Accounts. Zero Tracking.</h2>
+    <p class="mt-2 leading-relaxed" style="color:var(--ink-soft)">Stillweave runs 100% offline on your iPhone, with a fine-tunable in-app Volume slider and interfaces in English, 简体中文, and 繁體中文. Start with 5 soundscapes and 4-track Studio mixing free forever, or unlock Stillweave Pro with a single $4.99 purchase and own all 11 soundscapes, the complete 8-track Studio, and up to 200 saved mixes for life.</p>
   </div>
 </section>
 
 </main>
-<footer class="wrap pb-10 text-center text-[13px] font-bold" style="color:var(--ink-soft)"><nav class="flex justify-center gap-5 mb-3" aria-label="Footer"><a href="index.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a><a href="support.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a><a href="privacy.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a></nav><span><span data-lang="en">© 2026 ZeroVex Lab · All rights reserved</span><span data-lang="zh">© 2026 ZeroVex Lab · 保留所有权利</span></span></footer>
+<footer class="wrap pb-10 text-center text-[13px] font-bold" style="color:var(--ink-soft)"><nav class="flex justify-center gap-5 mb-3" aria-label="Footer"><a href="index.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">Home</a><a href="support.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">Support</a><a href="privacy.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">Privacy</a></nav><span>© 2026 ZeroVex Lab · All rights reserved</span></footer>
 <script src="site.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7447064e29d3444384545496657fa61f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

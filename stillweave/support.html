@@ -10,6 +10,11 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="description" content="Stillweave support and FAQ: restore Stillweave Pro, Siri &amp; Shortcuts, sleep timer options, background and lock-screen playback, custom mixes, and supported iOS versions.">
 <link rel="canonical" href="https://zerovexlab.com/stillweave/support.html">
+<link rel="alternate" hreflang="en" href="https://zerovexlab.com/stillweave/support.html">
+<link rel="alternate" hreflang="zh-CN" href="https://zerovexlab.com/zh/stillweave/support.html">
+<link rel="alternate" hreflang="x-default" href="https://zerovexlab.com/stillweave/support.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ZeroVex Lab">
 <meta property="og:title" content="Support · Stillweave · ZeroVex Lab">
@@ -18,6 +23,7 @@
 <meta property="og:image" content="https://zerovexlab.com/android-chrome-512x512.png">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="styles.css">
+<script src="/lang.js"></script>
 </head>
 <body>
 <header class="wrap pt-5 pb-2 flex flex-wrap items-center justify-between gap-3">
@@ -25,71 +31,63 @@
     <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--zero)" stroke-width="4.4"/><path d="M20.5 8.3C19.1 6.4 16.6 5.3 13.7 5.3 9.9 5.3 7 7.1 7 10c0 3.3 4.1 4 7 4.6 3 .6 6.8 1.3 6.8 4.5 0 2.8-2.9 4.6-6.8 4.6-3.1 0-5.9-1.2-7.4-3.3" stroke="var(--zero-hi)" stroke-width="1.1"/></svg>Stillweave<span class="text-[15px] font-bold" style="color:var(--ink-soft)">· 静织</span>
   </a>
   <nav class="order-3 sm:order-2 w-full sm:w-auto flex justify-center gap-1 rounded-full p-1" style="background:var(--nav-track)" aria-label="Pages">
-    <a class="tab" href="index.html"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
-    <a class="tab on" href="support.html" aria-current="page"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a>
-    <a class="tab" href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+    <a class="tab" href="index.html">Home</a>
+    <a class="tab on" href="support.html" aria-current="page">Support</a>
+    <a class="tab" href="privacy.html">Privacy</a>
   </nav>
-  <button id="lang" type="button" class="order-2 sm:order-3 flex rounded-full p-0.5 text-[12px] font-extrabold" style="background:var(--nav-track);border:0;color:var(--ink)" aria-label="切换语言 / Switch language" aria-pressed="false"><span class="rounded-full px-3 py-1.5" data-l="zh">中</span><span class="rounded-full px-3 py-1.5" data-l="en">EN</span></button>
+  <span id="lang" class="order-2 sm:order-3 flex rounded-full p-0.5 text-[12px] font-extrabold" style="background:var(--nav-track);color:var(--ink)"><a class="rounded-full px-3 py-1.5" data-l="zh" href="/zh/stillweave/support.html" lang="zh-CN" hreflang="zh-CN">中</a><a class="rounded-full px-3 py-1.5 lang-opt on" data-l="en" href="/stillweave/support.html" lang="en" hreflang="en" aria-current="true">EN</a></span>
 </header>
 <main class="wrap pb-10">
 
 <section id="v-support" class="view max-w-2xl mx-auto py-12">
-  <h1 class="text-4xl font-black m-0"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></h1>
-  <p class="mt-3" style="color:var(--ink-soft)"><span data-lang="en">Questions, feedback, or purchase help? Write to us anytime and we will reply promptly.</span><span data-lang="zh">遇到使用问题、功能建议或内购疑问？欢迎随时来信，我们将尽快回复。</span></p>
+  <h1 class="text-4xl font-black m-0">Support</h1>
+  <p class="mt-3" style="color:var(--ink-soft)">Questions, feedback, or purchase help? Write to us anytime and we will reply promptly.</p>
   <div class="card mt-8 p-6 flex flex-wrap items-center justify-between gap-4">
     <div>
-      <div class="text-[12px] font-extrabold tracking-wider" style="color:var(--ink-soft)"><span data-lang="en">DEVELOPER CONTACT</span><span data-lang="zh">开发者联系邮箱</span></div>
+      <div class="text-[12px] font-extrabold tracking-wider" style="color:var(--ink-soft)">DEVELOPER CONTACT</div>
       <a id="mail" class="text-[17px] font-black break-all" style="color:var(--plus)" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;</a>
     </div>
-    <button id="copy" type="button" class="press rounded-full px-5 py-2.5 font-extrabold" style="background:var(--zero);color:var(--on-zero);--b:var(--zero-deep);--base:var(--zero-deep)"><span id="copy-label" aria-live="polite"><span data-lang="en">Copy</span><span data-lang="zh">复制邮箱</span></span></button>
+    <button id="copy" type="button" class="press rounded-full px-5 py-2.5 font-extrabold" style="background:var(--zero);color:var(--on-zero);--b:var(--zero-deep);--base:var(--zero-deep)"><span id="copy-label" aria-live="polite">Copy</span></button>
   </div>
-  <h2 class="mt-10 mb-2 text-2xl font-black"><span data-lang="en">FAQ</span><span data-lang="zh">常见问题</span></h2>
+  <h2 class="mt-10 mb-2 text-2xl font-black">FAQ</h2>
   <div class="card px-6">
     <details>
-      <summary><span data-lang="en">How do I restore Stillweave Pro on a new iPhone?</span><span data-lang="zh">更换新手机或重装后，如何恢复 Stillweave Pro 权益？</span></summary>
-      <p data-lang="en">Stillweave Pro is a one-time, non-consumable purchase tied permanently to your Apple ID. Open Stillweave, tap the Settings icon in the top-right corner, and tap "Restore Purchases" to unlock your Pro access at no extra cost.</p>
-      <p data-lang="zh">Stillweave Pro 为一次性非消耗型买断制，永久绑定您的 Apple ID。重装或换机后，打开《静织》点击右上角设置图标，选择「恢复购买（Restore Purchases）」即可免费恢复全部权限。</p>
-    </details>
+      <summary>How do I restore Stillweave Pro on a new iPhone?</summary>
+      <p>Stillweave Pro is a one-time, non-consumable purchase tied permanently to your Apple ID. Open Stillweave, tap the Settings icon in the top-right corner, and tap "Restore Purchases" to unlock your Pro access at no extra cost.</p>
+          </details>
     <details>
-      <summary><span data-lang="en">Does audio keep playing when the screen is locked or Silent Mode is on?</span><span data-lang="zh">锁屏或开启侧边静音模式时，声音会继续播放吗？</span></summary>
-      <p data-lang="en">Yes. Stillweave uses the system media playback session, so soundscapes continue smoothly after locking your screen and remain audible even when Silent mode is enabled.</p>
-      <p data-lang="zh">会的。《静织》使用系统级媒体播放会话，锁屏后仍会持续稳定播放，且即使开启了 iPhone 侧边静音开关也能正常出声。</p>
-    </details>
+      <summary>Does audio keep playing when the screen is locked or Silent Mode is on?</summary>
+      <p>Yes. Stillweave uses the system media playback session, so soundscapes continue smoothly after locking your screen and remain audible even when Silent mode is enabled.</p>
+          </details>
     <details>
-      <summary><span data-lang="en">How do I play or pause Stillweave with Siri or Shortcuts?</span><span data-lang="zh">如何用 Siri 或快捷指令播放、暂停《静织》？</span></summary>
-      <p data-lang="en">Say “Hey Siri, play Stillweave” to start playback or “Hey Siri, pause Stillweave” to pause. In the Shortcuts app, the “Play Stillweave” action can also target a specific soundscape, and both actions can be used in automations such as Sleep Focus — even from the Lock Screen. Pro soundscapes require the one-time unlock. If playback doesn't start right away (for example right after restarting your iPhone), open Stillweave once and try again.</p>
-      <p data-lang="zh">对 Siri 说「嘿 Siri，播放 Stillweave」即可开始播放，说「嘿 Siri，暂停 Stillweave」即可暂停。在「快捷指令」App 中，「播放 Stillweave」动作还可指定某一款声景，两个动作都可用于自动化（如睡眠专注模式），锁屏也能触发。Pro 声景需先一次性解锁。如果播放没有立即开始（例如刚重启 iPhone 后），请先打开一次 Stillweave 再试。</p>
-    </details>
+      <summary>How do I play or pause Stillweave with Siri or Shortcuts?</summary>
+      <p>Say “Hey Siri, play Stillweave” to start playback or “Hey Siri, pause Stillweave” to pause. In the Shortcuts app, the “Play Stillweave” action can also target a specific soundscape, and both actions can be used in automations such as Sleep Focus — even from the Lock Screen. Pro soundscapes require the one-time unlock. If playback doesn't start right away (for example right after restarting your iPhone), open Stillweave once and try again.</p>
+          </details>
     <details>
-      <summary><span data-lang="en">What sleep timer options are available?</span><span data-lang="zh">睡眠定时有哪些选项？</span></summary>
-      <p data-lang="en">Choose continuous playback (∞), 15, 30, or 60 minutes, a custom duration from 5 to 240 minutes, or an end time on the clock (for example 23:30). Before playback stops, the audio can fade out gently over 5, 15, or 30 seconds.</p>
-      <p data-lang="zh">支持持续播放（∞）、15 / 30 / 60 分钟、5–240 分钟自定义时长，或指定时刻结束（如 23:30）。结束前可选择 5 秒、15 秒或 30 秒平滑淡出。</p>
-    </details>
+      <summary>What sleep timer options are available?</summary>
+      <p>Choose continuous playback (∞), 15, 30, or 60 minutes, a custom duration from 5 to 240 minutes, or an end time on the clock (for example 23:30). Before playback stops, the audio can fade out gently over 5, 15, or 30 seconds.</p>
+          </details>
     <details>
-      <summary><span data-lang="en">What's included in the free version, and what does Stillweave Pro add?</span><span data-lang="zh">免费版包含哪些内容？Stillweave Pro 多了什么？</span></summary>
-      <p data-lang="en">The free version includes five soundscapes (Deep Sleep, Rainy Window, Warm Focus, Soft White Noise, and Box Fan) and 4-track Studio mixing. Stillweave Pro is a one-time $4.99 purchase (no subscription) that unlocks all 11 soundscapes, all 8 Studio tracks, and up to 200 saved custom mixes that you can edit, rename, or duplicate anytime.</p>
-      <p data-lang="zh">免费版包含 5 款声景（深度助眠、窗边听雨、专注棕噪、柔和白噪、风扇声）与 4 轨基础混音。Stillweave Pro 为 $4.99 一次买断（无自动续费），解锁全部 11 款声景、8 轨完整调音室，以及最多 200 条可随时编辑、重命名或复制的自定义混音。</p>
-    </details>
+      <summary>What's included in the free version, and what does Stillweave Pro add?</summary>
+      <p>The free version includes five soundscapes (Deep Sleep, Rainy Window, Warm Focus, Soft White Noise, and Box Fan) and 4-track Studio mixing. Stillweave Pro is a one-time $4.99 purchase (no subscription) that unlocks all 11 soundscapes, all 8 Studio tracks, and up to 200 saved custom mixes that you can edit, rename, or duplicate anytime.</p>
+          </details>
     <details>
-      <summary><span data-lang="en">Where are my custom mixes saved?</span><span data-lang="zh">我的自定义混音保存在哪里？</span></summary>
-      <p data-lang="en">All custom mixes, pinned favorites, and timer preferences are stored locally on your device. No account login or cloud upload is ever required. You can keep up to 200 mixes and edit, rename, or duplicate them anytime from the saved mixes list.</p>
-      <p data-lang="zh">所有自定义混音、常驻置顶列表与定时偏好均安全保存在您的设备本地，无需注册账号或上传云端。最多可保存 200 条混音，随时可在已存混音列表中编辑、重命名或复制。</p>
-    </details>
+      <summary>Where are my custom mixes saved?</summary>
+      <p>All custom mixes, pinned favorites, and timer preferences are stored locally on your device. No account login or cloud upload is ever required. You can keep up to 200 mixes and edit, rename, or duplicate them anytime from the saved mixes list.</p>
+          </details>
     <details>
-      <summary><span data-lang="en">Which languages does the app support?</span><span data-lang="zh">应用支持哪些语言？</span></summary>
-      <p data-lang="en">English, Simplified Chinese (简体中文), and Traditional Chinese (繁體中文). Switch anytime in Settings → Language; on first launch the app matches your system language automatically.</p>
-      <p data-lang="zh">支持 English、简体中文与繁體中文，可在「设置 → 语言」中随时切换；首次启动时会自动匹配系统语言。</p>
-    </details>
+      <summary>Which languages does the app support?</summary>
+      <p>English, Simplified Chinese (简体中文), and Traditional Chinese (繁體中文). Switch anytime in Settings → Language; on first launch the app matches your system language automatically.</p>
+          </details>
     <details>
-      <summary><span data-lang="en">Which iOS versions are supported?</span><span data-lang="zh">支持哪些 iOS 系统版本？</span></summary>
-      <p data-lang="en">Stillweave requires iOS 17.5 or later.</p>
-      <p data-lang="zh">《静织》最低支持 iOS 17.5 及以上系统版本。</p>
-    </details>
+      <summary>Which iOS versions are supported?</summary>
+      <p>Stillweave requires iOS 17.5 or later.</p>
+          </details>
   </div>
 </section>
 
 </main>
-<footer class="wrap pb-10 text-center text-[13px] font-bold" style="color:var(--ink-soft)"><nav class="flex justify-center gap-5 mb-3" aria-label="Footer"><a href="index.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a><a href="support.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a><a href="privacy.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a></nav><span><span data-lang="en">© 2026 ZeroVex Lab · All rights reserved</span><span data-lang="zh">© 2026 ZeroVex Lab · 保留所有权利</span></span></footer>
+<footer class="wrap pb-10 text-center text-[13px] font-bold" style="color:var(--ink-soft)"><nav class="flex justify-center gap-5 mb-3" aria-label="Footer"><a href="index.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">Home</a><a href="support.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">Support</a><a href="privacy.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">Privacy</a></nav><span>© 2026 ZeroVex Lab · All rights reserved</span></footer>
 <script src="site.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7447064e29d3444384545496657fa61f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

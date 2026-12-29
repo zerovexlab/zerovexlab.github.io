@@ -190,8 +190,5 @@ details p{margin:0 4px 18px;color:var(--ink-soft);line-height:1.7}
   .md\:py-20{padding-top:5rem;padding-bottom:5rem}
 }
 
-/* Stillweave bilingual content toggling (CSS-driven) */
-[data-lang="zh"]{display:none}
-body.zh [data-lang="en"]{display:none}
-body.zh div[data-lang="zh"], body.zh p[data-lang="zh"], body.zh h1[data-lang="zh"], body.zh h2[data-lang="zh"]{display:block}
-body.zh span[data-lang="zh"]{display:inline}
+/* Language switcher (EN / 中) */
+.lang-opt.on{background:var(--surface);box-shadow:0 1px 4px rgba(0,0,0,.18)}

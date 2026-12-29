@@ -2,29 +2,7 @@
   var EMAIL = [115, 117, 112, 112, 111, 114, 116, 64, 122, 101, 114, 111, 118, 101, 120, 108, 97, 98, 46, 99, 111, 109]
     .map(function (c) { return String.fromCharCode(c); })
     .join("");
-  var saved = null;
-  try { saved = localStorage.getItem("sw_lang"); } catch (e) {}
-  var zh = saved === "zh";
-  var langBtn = document.getElementById("lang");
-  var langOpts = document.querySelectorAll("[data-l]");
-  function applyLang() {
-    document.body.classList.toggle("zh", zh);
-    document.documentElement.lang = zh ? "zh-CN" : "en";
-    if (langBtn) langBtn.setAttribute("aria-pressed", zh ? "true" : "false");
-    for (var i = 0; i < langOpts.length; i++) {
-      var on = langOpts[i].getAttribute("data-l") === (zh ? "zh" : "en");
-      langOpts[i].style.background = on ? "var(--surface)" : "transparent";
-      langOpts[i].style.boxShadow = on ? "0 1px 4px rgba(0,0,0,.18)" : "none";
-    }
-  }
-  applyLang();
-  if (langBtn) {
-    langBtn.addEventListener("click", function () {
-      zh = !zh;
-      try { localStorage.setItem("sw_lang", zh ? "zh" : "en"); } catch (e) {}
-      applyLang();
-    });
-  }
+  var zh = document.documentElement.lang.indexOf("zh") === 0;
   var mail = document.getElementById("mail");
   if (mail) {
     mail.textContent = EMAIL;
@@ -33,12 +11,12 @@
   var copyBtn = document.getElementById("copy");
   if (copyBtn) {
     var copyLabel = document.getElementById("copy-label");
-    var copyHTML = copyLabel.innerHTML;
+    var copyText = copyLabel.textContent;
     var resetTimer = null;
     var showCopied = function () {
       clearTimeout(resetTimer);
       copyLabel.textContent = zh ? "已复制 ✓" : "Copied ✓";
-      resetTimer = setTimeout(function () { copyLabel.innerHTML = copyHTML; }, 1800);
+      resetTimer = setTimeout(function () { copyLabel.textContent = copyText; }, 1800);
     };
     copyBtn.addEventListener("click", function () {
       var fallback = function () {

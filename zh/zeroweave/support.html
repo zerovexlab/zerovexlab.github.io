@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>技术支持 · 归零织线 ZeroWeave · ZeroVex Lab</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="description" content="归零织线 ZeroWeave 技术支持与常见问题。">
+<link rel="canonical" href="https://zerovexlab.com/zh/zeroweave/support.html">
+<link rel="alternate" hreflang="en" href="https://zerovexlab.com/zeroweave/support.html">
+<link rel="alternate" hreflang="zh-CN" href="https://zerovexlab.com/zh/zeroweave/support.html">
+<link rel="alternate" hreflang="x-default" href="https://zerovexlab.com/zeroweave/support.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroVex Lab">
+<meta property="og:title" content="技术支持 · 归零织线 ZeroWeave · ZeroVex Lab">
+<meta property="og:description" content="归零织线 ZeroWeave 技术支持与常见问题。">
+<meta property="og:url" content="https://zerovexlab.com/zh/zeroweave/support.html">
+<meta property="og:image" content="https://zerovexlab.com/android-chrome-512x512.png">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%23F4F2EC'/%3E%3Cpath d='M7 8h14L7 20h14' fill='none' stroke='%232E9E6B' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/zeroweave/styles.css">
+<script src="/lang.js"></script>
+</head>
+<body>
+<header class="wrap pt-5 pb-2 flex flex-wrap items-center justify-between gap-3">
+  <a href="/zh/" class="flex items-center gap-2 font-black text-[20px] no-underline" style="color:var(--ink)">
+    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h16L6 21h16" stroke="var(--zero)" stroke-width="5"/><path d="M6 7h16L6 21h16" stroke="#D5FFEA" stroke-width="1.3"/></svg>ZeroWeave
+  </a>
+  <nav class="order-3 sm:order-2 w-full sm:w-auto flex justify-center gap-1 rounded-full p-1" style="background:rgba(0,0,0,.05)" aria-label="页面">
+    <a class="tab" href="index.html"><span>首页</span></a>
+    <a class="tab on" href="support.html" aria-current="page"><span>技术支持</span></a>
+    <a class="tab" href="privacy.html"><span>隐私政策</span></a>
+  </nav>
+  <span id="lang" class="order-2 sm:order-3 flex rounded-full p-0.5 text-[12px] font-extrabold" style="background:rgba(0,0,0,.07);color:var(--ink)"><a class="rounded-full px-3 py-1.5 lang-opt on" data-l="zh" href="/zh/zeroweave/support.html" lang="zh-CN" hreflang="zh-CN" aria-current="true">中</a><a class="rounded-full px-3 py-1.5" data-l="en" href="/zeroweave/support.html" lang="en" hreflang="en">EN</a></span>
+</header>
+<main class="wrap pb-10">
+
+<section id="v-support" class="view max-w-2xl mx-auto py-12">
+  <h1 class="text-4xl font-black m-0"><span>技术支持</span></h1>
+  <p class="mt-3" style="color:var(--ink-soft)"><span>遇到问题或有建议？欢迎来信，我会尽快回复。</span></p>
+  <div class="card mt-8 p-6 flex flex-wrap items-center justify-between gap-4">
+    <div><div class="text-[12px] font-extrabold tracking-wider" style="color:var(--ink-soft)">开发者邮箱</div><a id="mail" class="text-[17px] font-black break-all" style="color:var(--plus)" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;</a></div>
+    <button id="copy" class="press rounded-full px-5 py-2.5 font-extrabold text-white" style="background:var(--zero);--b:#21744E;--base:#21744E"><span id="copy-label" aria-live="polite">复制</span></button>
+  </div>
+  <h2 class="mt-10 mb-2 text-2xl font-black">常见问题</h2>
+  <div class="card px-6">
+    <details><summary><span>为什么倍增 / 反转方块不能作为起手？</span></summary><p>×2 与 ± 需要作用于已有的数值，因此每条线必须从数字方块（+n 或 -n）开始。</p></details>
+    <details><summary><span>裂纹石块如何消除？</span></summary><p>裂纹石块无法被连线穿过，且会受重力影响向下掉落。当它上、下、左、右（四邻格）中的任意方块成功连线归零并消除时，相邻的裂纹石块会受到冲击，同步震碎消失。</p></details>
+    <details><summary><span>我的进度保存在哪里？</span></summary><p>进度仅保存在你的设备本地，不会上传。删除 App 后，本地进度也会一并清除。</p></details>
+    <details><summary><span>支持哪些系统版本？</span></summary><p>需要 iOS 13.0 或更高版本。</p></details>
+    <details><summary><span>如何恢复已购买的内购项目？</span></summary><p>所有内购项目（移除广告、视觉主题与组合包）均为绑定您 Apple ID 的一次性非消耗型买断项目。若您重新安装应用或更换设备，只需在《归零织线》内打开「设置」，点击「恢复购买」即可免费恢复全部已购权益。</p></details>
+  </div>
+</section>
+
+</main>
+<footer class="wrap pb-10 text-center text-[13px] font-bold" style="color:var(--ink-soft)"><nav class="flex justify-center gap-5 mb-3" aria-label="页脚"><a href="index.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">首页</a><a href="support.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">技术支持</a><a href="privacy.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">隐私政策</a></nav><span>© 2026 ZeroVex Lab · 保留所有权利</span></footer>
+<script src="/zeroweave/site.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7447064e29d3444384545496657fa61f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
