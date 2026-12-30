@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support · Tactus · ZeroVex Lab</title>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="64x64" href="icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="description" content="Tactus support and FAQ: haptic troubleshooting, Screen dark mode, restoring Tactus Pro, free vs Pro, deleting session history, and supported devices and languages.">
+<link rel="canonical" href="https://zerovexlab.com/tactus/support.html">
+<link rel="alternate" hreflang="en" href="https://zerovexlab.com/tactus/support.html">
+<link rel="alternate" hreflang="zh-CN" href="https://zerovexlab.com/zh/tactus/support.html">
+<link rel="alternate" hreflang="x-default" href="https://zerovexlab.com/tactus/support.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZeroVex Lab">
+<meta property="og:title" content="Support · Tactus · ZeroVex Lab">
+<meta property="og:description" content="Tactus support and FAQ: haptic troubleshooting, Screen dark mode, restoring Tactus Pro, free vs Pro, deleting session history, and supported devices and languages.">
+<meta property="og:url" content="https://zerovexlab.com/tactus/support.html">
+<meta property="og:image" content="https://zerovexlab.com/android-chrome-512x512.png">
+<meta name="theme-color" content="#0f1218">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="styles.css">
+<script src="../lang.js"></script>
+</head>
+<body>
+<header class="wrap pt-5 pb-2 flex flex-wrap items-center justify-between gap-3">
+  <a href="../index.html" class="flex items-center gap-2 font-black text-[20px] no-underline" style="color:var(--ink)">
+    <svg width="28" height="28" viewBox="0 0 212 212" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M145.4 86.8A43.8 43.8 0 0 1 145.4 125.2" stroke="var(--zero)" stroke-width="13.8"/><path d="M125.2 145.4A43.8 43.8 0 0 1 86.8 145.4" stroke="var(--zero)" stroke-width="13.8"/><path d="M66.6 125.2A43.8 43.8 0 0 1 66.6 86.8" stroke="var(--zero)" stroke-width="13.8"/><path d="M86.8 66.6A43.8 43.8 0 0 1 125.2 66.6" stroke="var(--zero)" stroke-width="13.8"/><circle cx="106" cy="106" r="17.6" fill="var(--zero)"/></svg>Tactus<span class="text-[15px] font-bold" style="color:var(--ink-soft)">· 触感呼吸</span>
+  </a>
+  <nav class="order-3 sm:order-2 w-full sm:w-auto flex justify-center gap-1 rounded-full p-1" style="background:var(--nav-track)" aria-label="Pages">
+    <a class="tab" href="index.html">Home</a>
+    <a class="tab on" href="support.html" aria-current="page">Support</a>
+    <a class="tab" href="privacy.html">Privacy</a>
+  </nav>
+  <span id="lang" class="order-2 sm:order-3 flex rounded-full p-0.5 text-[12px] font-extrabold" style="background:var(--nav-track);color:var(--ink)"><a class="rounded-full px-3 py-1.5" data-l="zh" href="../zh/tactus/support.html" lang="zh-CN" hreflang="zh-CN">中</a><a class="rounded-full px-3 py-1.5 lang-opt on" data-l="en" href="support.html" lang="en" hreflang="en" aria-current="true">EN</a></span>
+</header>
+<main class="wrap pb-10">
+
+<section id="v-support" class="view max-w-2xl mx-auto py-12">
+  <h1 class="text-4xl font-black m-0">Support</h1>
+  <p class="mt-3" style="color:var(--ink-soft)">Questions, troubleshooting, and guidance for Tactus on iOS.</p>
+  <div class="card mt-8 p-6 flex flex-wrap items-center justify-between gap-4">
+    <div>
+      <div class="text-[12px] font-extrabold tracking-wider" style="color:var(--ink-soft)">DEVELOPER CONTACT</div>
+      <a id="mail" class="text-[17px] font-black break-all" style="color:var(--plus)" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#122;&#101;&#114;&#111;&#118;&#101;&#120;&#108;&#97;&#98;&#46;&#99;&#111;&#109;</a>
+    </div>
+    <button id="copy" type="button" class="press rounded-full px-5 py-2.5 font-extrabold" style="background:var(--zero);color:var(--on-zero);--b:var(--zero-deep);--base:var(--zero-deep)"><span id="copy-label" aria-live="polite">Copy</span></button>
+  </div>
+  <h2 class="mt-10 mb-2 text-2xl font-black">FAQ</h2>
+  <div class="card px-6">
+    <details>
+      <summary>Why can’t I feel any haptics during a session?</summary>
+      <p>Please check the following: (1) Make sure Haptic Intensity in Tactus Settings is not set to Off; (2) Confirm you are using an iPhone with Taptic Engine and System Haptics is enabled in iOS Settings → Sounds &amp; Haptics; (3) Haptics require Tactus to stay in the foreground with the screen awake—if you switch apps or lock your screen, tap Resume when returning; (4) Low Power Mode disables Core Haptics (visual cues and harmonic soundscapes remain available).</p>
+    </details>
+    <details>
+      <summary>Does Tactus work when Silent Mode is on?</summary>
+      <p>Yes. Tactus uses Apple’s Core Haptics engine, so tactile breathing cues continue to play normally even when your iPhone’s Ring/Silent switch or Action Button is set to Silent.</p>
+    </details>
+    <details>
+      <summary>How does Screen dark mode work without stopping haptics?</summary>
+      <p>Because iOS suspends haptics when you lock your phone with the power button, use Tactus’s Screen mode instead. You can select Auto, Always on, or Screen dark in Settings, or tap the “Screen dark” button during an active session (a one-time guide sheet explains how it works). The display turns dark to reduce glare while haptics keep running smoothly—tap the center of the screen to show the controls.</p>
+    </details>
+    <details>
+      <summary>How do I pause or end a session early?</summary>
+      <p>During any active session, tap Pause to temporarily hold your progress (and tap Resume to continue), or press and hold the “Hold to end” button to stop the session early. Only fully completed sessions are saved to History.</p>
+    </details>
+    <details>
+      <summary>What is included for free vs. Tactus Pro, and how do I restore my purchase?</summary>
+      <p>Free forever includes Coherent (default) and Box rhythms, the Classic haptic theme, all 5 calibrated intensity levels, phase ticks, real-time harmonic soundscapes, and local History. Tactus Pro (one-time purchase) unlocks 4·7·8, Calm 4·6, the Custom Rhythm editor, and Pulse &amp; Tide themes. To restore on a new device, open Settings → tap the “Tactus Pro” card → tap “Restore Purchase” below the Unlock button on the paywall.</p>
+    </details>
+    <details>
+      <summary>How do I delete or clear my session history?</summary>
+      <p>To delete a single record, open History, swipe left on the session row, tap Delete, and confirm. To erase all records, open Settings, scroll below the Language section (above About), and slide the “Clear history data” control to confirm.</p>
+    </details>
+    <details>
+      <summary>Which devices and languages are supported?</summary>
+      <p>Tactus requires iOS 16.0 or later. Full tactile playback requires a physical iPhone with Taptic Engine (devices without Taptic Engine can still use visual pacing and harmonic soundscapes). Tactus follows your system language by default and lets you switch between English, 简体中文, and 繁體中文 inside Settings.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+<footer class="wrap pb-10 text-center text-[13px] font-bold" style="color:var(--ink-soft)"><nav class="flex justify-center gap-5 mb-3" aria-label="Footer"><a href="index.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">Home</a><a href="support.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">Support</a><a href="privacy.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)">Privacy</a></nav><span>© 2026 ZeroVex Lab · All rights reserved</span></footer>
+<script src="site.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7447064e29d3444384545496657fa61f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
